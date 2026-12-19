@@ -26,3 +26,9 @@ shap
 
 # --- Week 8 ---
 locust
+
+# --- Week 9 ---
+mlflow
+pytest
+pyyaml
+evidently
