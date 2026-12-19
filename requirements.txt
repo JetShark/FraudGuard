@@ -23,3 +23,6 @@ requests
 # --- Week 7 ---
 fairlearn
 shap
+
+# --- Week 8 ---
+locust
