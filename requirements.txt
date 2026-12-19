@@ -14,3 +14,8 @@ ipykernel>=6.25
 
 # --- Week 3 ---
 boto3
+
+# --- Week 5 ---
+fastapi
+uvicorn
+requests
