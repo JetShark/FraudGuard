@@ -19,3 +19,7 @@ boto3
 fastapi
 uvicorn
 requests
+
+# --- Week 7 ---
+fairlearn
+shap
